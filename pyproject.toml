@@ -1,0 +1,13 @@
+[project]
+name = "motor-fault-pred"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "kaggle>=1.7.4.5",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.6",
+    "plotly>=6.3.0",
+    "xgboost>=3.0.5",
+]
