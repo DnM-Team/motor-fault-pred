@@ -5,9 +5,16 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "joblib>=1.5.2",
     "kaggle>=1.7.4.5",
     "lightgbm>=4.6.0",
     "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
     "plotly>=6.3.0",
+    "pywavelets>=1.9.0",
+    "scikit-learn>=1.7.2",
+    "scipy>=1.16.2",
+    "streamlit>=1.49.1",
     "xgboost>=3.0.5",
 ]
