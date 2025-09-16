@@ -9,10 +9,10 @@ The pipeline scans raw IMS data, extracts time/frequency features per file, trai
 
 ## Team
 | AC.NO    | Name          | Role                         | Contributions                                                                            |
-|202174131 | Team Lead     | Data & Modeling Lead         | Problem framing, feature design, training classifier & RUL models, evaluation            |
-|202174038 | Data Engineer | Data Engineering & Pipelines | Project structure, `scan_all` indexing, `build_features.py`, data flow & reproducibility |
-|202173001 | MLOps         | MLOps & Deployment           | Env setup with **uv**, packaging, `.gitignore`, artifact handling, CLI commands          |
-|202274146 | Frontend      | Streamlit Frontend & UX      | `app.py` web UI, KPIs & plots (time series, PSD), user experience                        |
+|202174131 | Lubna Monir Al-Qalisi     | Data & Modeling Lead         | Problem framing, feature design, training classifier & RUL models, evaluation            |
+|202174038 | Ohood Abdullah Al-Fawdaie | Data Engineering & Pipelines | Project structure, `scan_all` indexing, `build_features.py`, data flow & reproducibility |
+|202173001 | Rash Mohammed Al-Kodshi   | MLOps & Deployment           | Env setup with **uv**, packaging, `.gitignore`, artifact handling, CLI commands          |
+|202274146 | Manal Ali Mayas           | Streamlit Frontend & UX      | `app.py` web UI, KPIs & plots (time series, PSD), user experience                        |
 
 ## Tech Stack
 -Python 3.12 + uv(https://astral.sh/uv) for dependency/env management
